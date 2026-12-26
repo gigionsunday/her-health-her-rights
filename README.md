@@ -17,7 +17,14 @@ Open `index.html` in a modern browser. This static MVP has no build step or runt
 
 ## Deployment
 
-GitHub Actions deploys the static site to GitHub Pages when changes are pushed to `main`. The deployment workflow publishes the site shell, styles, app script, and logo assets. No build step or runtime dependencies are required.
+Deploy this static site with the Vercel CLI from the project root:
+
+```sh
+npx vercel
+npx vercel --prod
+```
+
+The first command links the local directory to a Vercel project; the second publishes a production deployment. No build step or runtime dependencies are required. GitHub Actions is not used for deployment.
 
 ## Future assistant integration
 
